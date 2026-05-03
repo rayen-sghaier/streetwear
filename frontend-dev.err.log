@@ -1,0 +1,25 @@
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\pc\streetwear\frontend\.next\cache\webpack\client-development\1.pack.gz_' -> 'C:\Users\pc\streetwear\frontend\.next\cache\webpack\client-development\1.pack.gz'
+Could not find files for /_error in .next/build-manifest.json
+Could not find files for /_error in .next/build-manifest.json
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+Could not find files for /_error in .next/build-manifest.json
+Could not find files for /_error in .next/build-manifest.json
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\Users\pc\streetwear\frontend\.next\server\app\shop\page.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../frontend/.next/server/app/shop/page' in C:\Users\pc\streetwear\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\Users\pc\streetwear\frontend\.next\server\app\shop\page.js', but to 'Error: Can't resolve '../../../../frontend/.next/server/app/shop/page' in 'C:\Users\pc\streetwear\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../frontend/.next/server/app/shop/page (expected C:\Users\pc\streetwear\frontend\.next\server\app\shop\page.js)
+<w>  at file dependencies C:\Users\pc\streetwear\node_modules\next\dist\server\require.js
+<w>  at file C:\Users\pc\streetwear\node_modules\next\dist\server\require.js
+<w>  at file dependencies C:\Users\pc\streetwear\node_modules\next\dist\server\load-components.js
+<w>  at file C:\Users\pc\streetwear\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies C:\Users\pc\streetwear\node_modules\next\dist\build\utils.js
+<w>  at file C:\Users\pc\streetwear\node_modules\next\dist\build\utils.js
+<w>  at file dependencies C:\Users\pc\streetwear\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file C:\Users\pc\streetwear\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at resolve commonjs C:\Users\pc\streetwear\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+npm error Lifecycle script `dev` failed with error:
+npm error code 4294967295
+npm error path C:\Users\pc\streetwear\frontend
+npm error workspace @dropzone/frontend@1.0.0
+npm error location C:\Users\pc\streetwear\frontend
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c next dev --hostname 127.0.0.1 --port 3000

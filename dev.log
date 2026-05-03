@@ -1,0 +1,56 @@
+
+> dropzone-streetwear@1.0.0 dev
+> concurrently "npm run dev --workspace backend" "npm run dev --workspace frontend"
+
+[0] 
+[0] > @dropzone/backend@1.0.0 dev
+[0] > tsx watch src/server.ts
+[0] 
+[1] 
+[1] > @dropzone/frontend@1.0.0 dev
+[1] > next dev
+[1] 
+[1]   ▲ Next.js 14.2.35
+[1]   - Local:        http://localhost:3000
+[1]   - Environments: .env.local
+[1] 
+[1]  ✓ Starting...
+[0] MongoDB connected: dropzone
+[0] DROPZONE API running on http://localhost:5000
+[1]  ✓ Ready in 2s
+[1]  ○ Compiling /new-drops ...
+[1]  ✓ Compiled /new-drops in 3.7s (1279 modules)
+[1]  ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[1]  GET /new-drops 200 in 3889ms
+[1]  GET /_next/static/webpack/13b52611e66c06a4.webpack.hot-update.json 404 in 4014ms
+[1]  ✓ Compiled in 350ms (638 modules)
+[1]  GET /new-drops 200 in 130ms
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 128.675 ms - 2681[0m
+[1]  ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[1]  GET /new-drops 200 in 88ms
+[1]  GET /_next/static/webpack/13b52611e66c06a4.webpack.hot-update.json 404 in 89ms
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 46.350 ms - 2681[0m
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 112.595 ms - 2681[0m
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 112.714 ms - 2681[0m
+[1]  GET /new-drops 200 in 181ms
+[0] [0mGET /uploads/products/1777776643899-screenshot-2024-12-19-203625.png [36m304[0m 2.599 ms - -[0m
+[0] [0mGET /api/health [32m200[0m 0.435 ms - 40[0m
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 111.367 ms - 2681[0m
+[1]  GET /new-drops 200 in 163ms
+[1]  ✓ Compiled / in 467ms (1285 modules)
+[0] [0mGET /api/products [32m200[0m 111.982 ms - 3251[0m
+[1]  GET / 200 in 696ms
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 106.945 ms - 2681[0m
+[1]  GET /new-drops 200 in 169ms
+[0] [0mGET /uploads/products/1777776643899-screenshot-2024-12-19-203625.png [36m304[0m 1.150 ms - -[0m
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 100.472 ms - 2681[0m
+[1]  GET /new-drops 200 in 168ms
+[0] [0mGET /uploads/products/1777776643899-screenshot-2024-12-19-203625.png [36m304[0m 0.539 ms - -[0m
+[1]  ○ Compiling /shop ...
+[1]  ✓ Compiled /shop in 542ms (1300 modules)
+[0] [0mGET /api/products [32m200[0m 107.285 ms - 3251[0m
+[1]  GET /shop 200 in 759ms
+[0] [0mGET /uploads/products/1777776643899-screenshot-2024-12-19-203625.png [36m304[0m 0.606 ms - -[0m
+[0] [0mGET /api/products [32m200[0m 113.100 ms - 3251[0m
+[0] [0mGET /api/products?newArrivals=true [32m200[0m 110.427 ms - 2681[0m
+[0] [0mPOST /api/orders [32m201[0m 395.533 ms - 616[0m

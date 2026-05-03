@@ -1,0 +1,29 @@
+
+> @dropzone/frontend@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+  ▲ Next.js 14.2.35
+  - Local:        http://127.0.0.1:3000
+  - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 1644ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6.9s (1284 modules)
+ ✓ Compiled in 536ms (639 modules)
+ ✓ Compiled in 453ms (1270 modules)
+ GET / 200 in 117ms
+ ○ Compiling /shop ...
+ ✓ Compiled /shop in 748ms (1307 modules)
+ GET /shop 200 in 942ms
+ GET /product/rift-heavyweight-hoodie 200 in 1465ms
+   Reload env: .env.local
+ ✓ Compiled in 3.5s (650 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1430ms (904 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 564ms (1131 modules)
+ GET /_next/static/webpack/6d08dc4c1d2c33a5.webpack.hot-update.json 404 in 2202ms
+ ○ Compiling /product/[id] ...
+ ✓ Compiled /product/[id] in 1025ms (683 modules)
+ GET /product/afterhours-bomber-jacket 200 in 1046ms
