@@ -59,6 +59,17 @@ app.use(express.json({ limit: "2mb" }));
 app.use(express.urlencoded({ extended: true }));
 app.use("/uploads", express.static(path.resolve(process.cwd(), "uploads")));
 
+app.get("/", (_req, res) => {
+  res.json({
+    status: "ok",
+    service: "dropzone-api",
+    docs: {
+      health: "/api/health",
+      products: "/api/products"
+    }
+  });
+});
+
 app.get("/api/health", (_req, res) => {
   res.json({
     status: "ok",

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: dropzone-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_DB_NAME
+        value: dropzone
+      - key: DNS_SERVERS
+        value: 1.1.1.1,8.8.8.8
+      - key: ALLOW_JSON_FALLBACK
+        value: "false"
